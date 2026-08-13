@@ -1,6 +1,6 @@
 {
   "name": "@dmytromykhailiuk/execution-blocker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Promise-based FIFO execution lock with independent queues per id — run async logic strictly one at a time. Zero dependencies.",
   "type": "module",
   "sideEffects": false,
@@ -68,5 +68,5 @@
   "bugs": {
     "url": "https://github.com/dmytromykhailiuk/execution-blocker/issues"
   },
-  "homepage": "https://github.com/dmytromykhailiuk/execution-blocker#readme"
+  "homepage": "https://dmytromykhailiuk.github.io/execution-blocker/"
 }
